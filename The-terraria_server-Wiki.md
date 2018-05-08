@@ -1,0 +1,3 @@
+Welcome to the `terraria_server` documentation! This wiki aims to be the source of truth for consuming the `terraria_server` role to deploy a fleet of Terraria servers.
+
+If there are any issues with this wiki, or if you feel there are places where this wiki could be improved or correct - please feel free to open an [issue](https://github.com/Komish/terraria_server/issues) if one does not already exist
