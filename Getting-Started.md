@@ -17,7 +17,7 @@ For a single host, your inventory may look like the following - adjust the IP ad
 ```
 [servers]
 192.168.10.10 ansible_user=root
-
+```
 ### Building a Variables File
 
 There are additional server variables that can be configured, but most single-instance deployments for private/personal use will be looking to configure the following variables. Create a file with the following keys, and adjust the values to fit your needs.
