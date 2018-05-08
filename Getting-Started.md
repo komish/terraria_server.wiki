@@ -43,7 +43,7 @@ server_password: "ARANDOMPASSWORDHERE1"
 
 Create a playbook file with the minimum required variable, `terraria_version`, defined - the latest as of this writing being 1353.
 
-```
+```yaml
 ---
 - hosts: servers
   roles:
