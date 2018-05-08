@@ -24,8 +24,8 @@ There are additional server variables that can be configured, but most single-in
 
 For a full list of variables and their options (where relevant), please review the [documentation](https://github.com/Komish/terraria_server/wiki/Role-Variables).
 
-```
----yaml
+```yaml
+---
 world_name: "ServerNameGoesHere"
 world_motd: "ServerMOTDGoesHere"
 world_difficulty: "normal"
